@@ -61,4 +61,4 @@ Symbiosis Institute of Business Management, Nagpur
 
 ## Disclaimer
 
-This is an independent academic/practice analytics project. The dataset is not verified as actual Amazon internal sales data and does not represent official Amazon business performance.
+This is an independent practice analytics project. The dataset is not verified as actual Amazon internal sales data and does not represent official Amazon business performance.
